@@ -1,0 +1,227 @@
+/* Custom styling to enhance Streamlit UI with premium aesthetics */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+/* Main Body styling overrides */
+html, body, [data-testid="stAppViewContainer"] {
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f7fafc;
+}
+
+/* Glassmorphic cards */
+.glass-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 16px;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.04);
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.08);
+    border-color: rgba(59, 130, 246, 0.3);
+}
+
+/* Custom dashboard headers */
+.dashboard-header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.3);
+}
+
+/* Custom metrics grid */
+.metric-container {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    border-left: 5px solid #3b82f6;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* Custom coaching chat bubble styling */
+.coach-bubble {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 18px 18px 18px 0px;
+    padding: 20px;
+    color: #166534;
+    margin-bottom: 15px;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(22, 101, 52, 0.05);
+}
+
+.coach-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #14532d;
+}
+
+.coach-avatar {
+    width: 32px;
+    height: 32px;
+    background: #22c55e;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    box-shadow: 0 2px 8px rgba(34, 197, 94, 0.3);
+}
+
+/* Breathing Bubble animation container */
+.breath-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 320px;
+    width: 100%;
+    margin: 20px 0;
+    position: relative;
+}
+
+.breath-circle {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.6) 0%, rgba(30, 58, 138, 0.9) 100%);
+    box-shadow: 0 0 40px rgba(59, 130, 246, 0.6), inset 0 0 20px rgba(255, 255, 255, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    animation: breathing 16s infinite ease-in-out;
+    user-select: none;
+    z-index: 2;
+}
+
+.breath-halo {
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 2px solid rgba(59, 130, 246, 0.3);
+    animation: breathing-halo 16s infinite ease-in-out;
+    z-index: 1;
+}
+
+/* Breathing keyframes matching:
+   0% -> 25% Inhale (expand to 1.7)
+   25% -> 50% Hold (stay at 1.7)
+   50% -> 75% Exhale (contract to 1.0)
+   75% -> 100% Hold (stay at 1.0)
+*/
+@keyframes breathing {
+    0% { transform: scale(1.0); background: radial-gradient(circle, rgba(59, 130, 246, 0.6) 0%, rgba(30, 58, 138, 0.9) 100%); box-shadow: 0 0 30px rgba(59, 130, 246, 0.4); }
+    25% { transform: scale(1.6); background: radial-gradient(circle, rgba(147, 197, 253, 0.8) 0%, rgba(59, 130, 246, 1) 100%); box-shadow: 0 0 60px rgba(147, 197, 253, 0.8); }
+    50% { transform: scale(1.6); background: radial-gradient(circle, rgba(147, 197, 253, 0.8) 0%, rgba(59, 130, 246, 1) 100%); box-shadow: 0 0 60px rgba(147, 197, 253, 0.8); }
+    75% { transform: scale(1.0); background: radial-gradient(circle, rgba(59, 130, 246, 0.6) 0%, rgba(30, 58, 138, 0.9) 100%); box-shadow: 0 0 30px rgba(59, 130, 246, 0.4); }
+    100% { transform: scale(1.0); background: radial-gradient(circle, rgba(59, 130, 246, 0.6) 0%, rgba(30, 58, 138, 0.9) 100%); box-shadow: 0 0 30px rgba(59, 130, 246, 0.4); }
+}
+
+@keyframes breathing-halo {
+    0% { transform: scale(1.0); opacity: 0.8; }
+    25% { transform: scale(2.2); opacity: 0.2; }
+    50% { transform: scale(2.2); opacity: 0.2; }
+    75% { transform: scale(1.0); opacity: 0.8; }
+    100% { transform: scale(1.0); opacity: 0.8; }
+}
+
+/* Stress score badges */
+.badge-low {
+    background-color: #dcfce7;
+    color: #15803d;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+
+.badge-balanced {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+
+.badge-high {
+    background-color: #ffedd5;
+    color: #c2410c;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+
+.badge-burnout {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+
+/* Form section headers */
+.form-section-header {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1e293b;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    margin-top: 24px;
+}
+
+/* Quick advice grid items */
+.advice-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    border-left: 4px solid #10b981;
+}
+
+.advice-card.warning {
+    border-left-color: #f59e0b;
+}
+
+.advice-card.danger {
+    border-left-color: #ef4444;
+}
+
+.advice-title {
+    font-weight: 700;
+    margin-bottom: 4px;
+    font-size: 1rem;
+    color: #1e293b;
+}
+
+.advice-body {
+    font-size: 0.925rem;
+    color: #475569;
+    line-height: 1.4;
+}

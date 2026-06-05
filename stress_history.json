@@ -1,0 +1,92 @@
+[
+    {
+        "timestamp": "2026-06-04 15:46:49",
+        "stress_score": 38.0,
+        "syllabus_completion": 60,
+        "days_left": 151,
+        "sleep_quality": 60,
+        "anxiety_level": 80,
+        "study_hours": 6.0,
+        "mock_trend": "Stable"
+    },
+    {
+        "timestamp": "2026-06-04 15:49:54",
+        "stress_score": 43.0,
+        "syllabus_completion": 60,
+        "days_left": 151,
+        "sleep_quality": 60,
+        "anxiety_level": 80,
+        "study_hours": 7.0,
+        "mock_trend": "Stable"
+    },
+    {
+        "timestamp": "2026-06-04 15:51:06",
+        "stress_score": 43.0,
+        "syllabus_completion": 60,
+        "days_left": 151,
+        "sleep_quality": 50,
+        "anxiety_level": 80,
+        "study_hours": 7.0,
+        "mock_trend": "Stable"
+    },
+    {
+        "timestamp": "2026-06-04 15:55:09",
+        "stress_score": 38.0,
+        "syllabus_completion": 60,
+        "days_left": 151,
+        "sleep_quality": 50,
+        "anxiety_level": 90,
+        "study_hours": 7.0,
+        "mock_trend": "Stable"
+    },
+    {
+        "timestamp": "2026-06-04 15:58:09",
+        "stress_score": 47.0,
+        "syllabus_completion": 40,
+        "days_left": 151,
+        "sleep_quality": 50,
+        "anxiety_level": 90,
+        "study_hours": 7.0,
+        "mock_trend": "Stable"
+    },
+    {
+        "timestamp": "2026-06-04 16:02:13",
+        "stress_score": 53.0,
+        "syllabus_completion": 45,
+        "days_left": 151,
+        "sleep_quality": 81,
+        "anxiety_level": 90,
+        "study_hours": 7.0,
+        "mock_trend": "Stable"
+    },
+    {
+        "timestamp": "2026-06-04 16:02:47",
+        "stress_score": 45.3,
+        "syllabus_completion": 45,
+        "days_left": 151,
+        "sleep_quality": 81,
+        "anxiety_level": 90,
+        "study_hours": 7.0,
+        "mock_trend": "Stable"
+    },
+    {
+        "timestamp": "2026-06-04 16:03:33",
+        "stress_score": 45.3,
+        "syllabus_completion": 45,
+        "days_left": 151,
+        "sleep_quality": 81,
+        "anxiety_level": 98,
+        "study_hours": 7.0,
+        "mock_trend": "Stable"
+    },
+    {
+        "timestamp": "2026-06-04 16:04:16",
+        "stress_score": 46.9,
+        "syllabus_completion": 10,
+        "days_left": 151,
+        "sleep_quality": 4,
+        "anxiety_level": 100,
+        "study_hours": 12.0,
+        "mock_trend": "Declining"
+    }
+]
